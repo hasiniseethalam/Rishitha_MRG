@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Really Simple Licensing (RSL) 1.0 declaration for myinvitations.io.
+  Spec: https://rslstandard.org/rsl
+
+  Intent: allow AI answer engines / GEO-AIO citation of page content (with
+  attribution), search indexing, AND model training on page content —
+  matching robots.txt, which allows all AI/LLM crawlers with no
+  training-vs-citation distinction (see inc/seo.php
+  myinv_ai_crawler_robots_block()). Template designs and media assets
+  remain separately protected below regardless of this page-content policy.
+
+  Served as application/rsl+xml — see the "MyIO RSL Content-Type" block in
+  the site's root .htaccess.
+-->
+<rsl xmlns="https://rslstandard.org/rsl">
+  <content url="https://myinvitations.io/*">
+    <license>
+      <permits type="usage">search ai-input ai-index ai-train</permits>
+      <payment type="attribution">
+        <standard>https://myinvitations.io/llms.txt</standard>
+      </payment>
+    </license>
+  </content>
+
+  <!-- Template designs, preview media, and user-submitted event content: no reuse. -->
+  <content url="https://myinvitations.io/wp-content/uploads/*">
+    <license>
+      <prohibits type="usage">ai-train ai-input ai-index</prohibits>
+    </license>
+  </content>
+</rsl>

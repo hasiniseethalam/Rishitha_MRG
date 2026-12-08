@@ -1,0 +1,19 @@
+{
+  "name": "mangalyam-wedding-invitation",
+  "version": "1.0.0",
+  "description": "Mangalyam - Premium South Indian Digital Wedding Invitation Website Clone",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "wedding",
+    "invitation",
+    "mangalyam",
+    "south-indian",
+    "interactive"
+  ],
+  "author": "",
+  "license": "ISC"
+}
